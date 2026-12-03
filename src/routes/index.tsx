@@ -171,7 +171,7 @@ function Hero() {
         <Reveal delay={300}>
           <div className="mt-10 flex flex-wrap gap-4">
             <a href="#projects" className="btn-primary">View Projects <ArrowRight className="h-4 w-4" /></a>
-            <a href={profile.resumeUrl} target="_blank" rel="noreferrer" className="btn-ghost"><Download className="h-4 w-4" /> Download Resume</a>
+            <a href={profile.resumeUrl} download="Samiksha_Alhat_Resume.pdf" className="btn-ghost"><Download className="h-4 w-4" /> Download Resume</a>
           </div>
         </Reveal>
       </div>

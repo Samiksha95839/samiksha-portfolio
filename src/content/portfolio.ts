@@ -1,12 +1,13 @@
 // Edit all portfolio content here.
+import resumeAsset from "../assets/Samiksha_Alhat_Resume.pdf.asset.json";
+
 export const profile = {
   name: "Samiksha Alhat",
   title: "Aspiring AI/ML Engineer | Software Developer",
   location: "Pune, India",
   intro:
     "Computer Engineering student who enjoys turning ideas into working software — from full-stack web apps to data-driven tools. Currently seeking AI/ML Engineering and Software Development internships.",
-  // Replace with "/resume.pdf" once the file is in /public
-  resumeUrl: "https://www.linkedin.com/in/samiksha-alhat-56a288352/",
+  resumeUrl: resumeAsset.url,
   linkedin: "https://www.linkedin.com/in/samiksha-alhat-56a288352/",
   github: "https://github.com/Samiksha95839",
 };
@@ -20,11 +21,11 @@ export const about = [
 export const interests = ["Machine Learning", "Generative AI", "Full-Stack Development", "Data Analytics", "Cloud"];
 
 export const skills: { group: string; items: string[] }[] = [
-  { group: "Programming", items: ["Python", "Java", "C++", "JavaScript"] },
-  { group: "Web Development", items: ["HTML", "CSS", "React", "Node.js", "REST APIs"] },
-  { group: "Database", items: ["SQL", "MySQL", "MongoDB"] },
-  { group: "AI/ML", items: ["NumPy", "Pandas", "Scikit-learn", "Generative AI", "Prompt Engineering"] },
-  { group: "Tools", items: ["Git", "GitHub", "VS Code", "Google Cloud", "Jupyter"] },
+  { group: "Programming", items: ["Python", "JavaScript", "SQL", "C"] },
+  { group: "Web Development", items: ["HTML", "CSS", "Node.js", "Express.js", "REST APIs"] },
+  { group: "Database", items: ["MongoDB", "SQL", "DBMS"] },
+  { group: "AI/ML", items: ["Machine Learning Fundamentals", "Natural Language Processing (NLP)"] },
+  { group: "Tools", items: ["Visual Studio Code", "Microsoft Excel"] },
 ];
 
 export type ProjectStatus = "In progress" | "Completed";
@@ -42,22 +43,26 @@ export const projects: {
     status: "In progress",
     statusNote: "Frontend & backend implemented · AI features pending",
     description:
-      "A career guidance platform that helps students explore career paths and plan their learning journey.",
+      "A full-stack platform helping students explore courses, colleges, eligibility criteria and career pathways after Classes 10 and 12.",
     highlights: [
-      "Frontend and backend are implemented and working",
-      "AI-powered recommendations are planned and not yet built",
+      "Responsive pages for registration, login, college exploration and profile management",
+      "Backend REST APIs with Node.js and Express.js, MongoDB for course data",
+      "AI-powered recommendations are a future enhancement, not yet implemented",
     ],
-    tech: ["React", "Node.js", "Database", "AI (planned)"],
+    tech: ["HTML", "CSS", "JavaScript", "Node.js", "Express.js", "MongoDB"],
     link: "https://github.com/Samiksha95839",
   },
   {
     name: "AI-Powered Job and Placement Analytics System",
     status: "In progress",
-    statusNote: "Under development",
+    statusNote: "Concept & design stage",
     description:
-      "An analytics system designed to explore job and placement data and surface useful insights for students and placement teams.",
-    highlights: ["Data analysis of placement trends", "Planned AI-driven insights and dashboards"],
-    tech: ["Python", "Pandas", "SQL", "Machine Learning"],
+      "A system concept for organising student skills, projects and academic information alongside job requirements.",
+    highlights: [
+      "Skill-matching and skill-gap analysis against relevant job roles",
+      "AI/ML career recommendations and placement analytics planned, not yet implemented",
+    ],
+    tech: ["Python", "SQL", "Machine Learning", "NLP", "Data Visualization"],
     link: "https://github.com/Samiksha95839",
   },
   {
@@ -75,7 +80,7 @@ export const education = [
   {
     degree: "Bachelor of Engineering — Computer Engineering",
     school: "Dr. D. Y. Patil Institute of Technology",
-    place: "Pimpri, Pune",
+    place: "Pimpri, Pune · Sep 2024 – Jun 2028",
   },
 ];
 
