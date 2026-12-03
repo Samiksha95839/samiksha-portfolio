@@ -7,6 +7,8 @@ export const profile = {
   location: "Pune, India",
   intro:
     "Computer Engineering student who enjoys turning ideas into working software — from full-stack web apps to data-driven tools. Currently seeking AI/ML Engineering and Software Development internships.",
+  // Upload your photo, then paste its asset URL here. Leave "" to show the initials card.
+  photo: "",
   resumeUrl: resumeAsset.url,
   linkedin: "https://www.linkedin.com/in/samiksha-alhat-56a288352/",
   github: "https://github.com/Samiksha95839",
@@ -64,15 +66,6 @@ export const projects: {
       "AI/ML career recommendations and placement analytics planned, not yet implemented",
     ],
     tech: ["Python", "SQL", "Machine Learning", "NLP", "Data Visualization"],
-    link: "https://github.com/Samiksha95839",
-  },
-  {
-    name: "TraceSphere",
-    status: "Completed",
-    statusNote: "Completed",
-    description: "A tracking and tracing project focused on organising and following information in one place.",
-    highlights: ["Clean, structured data flow", "Built as a hands-on learning project"],
-    tech: ["JavaScript", "Web", "Database"],
     link: "https://github.com/Samiksha95839",
   },
 ];

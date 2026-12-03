@@ -63,7 +63,7 @@ function Index() {
         </Section>
 
         <Section id="projects" eyebrow="Featured projects" title="Things I'm building">
-          <div className="grid gap-6 lg:grid-cols-3">
+          <div className="grid gap-6 lg:grid-cols-2">
             {projects.map((p, i) => (
               <Reveal key={p.name} delay={i * 100}>
                 <article className="glass glass-hover flex h-full flex-col rounded-2xl p-7">
@@ -154,29 +154,53 @@ function Header() {
 function Hero() {
   return (
     <section id="top" className="relative px-6 pb-24 pt-28 md:pt-40">
-      <div className="mx-auto max-w-6xl">
-        <Reveal>
-          <p className="inline-flex items-center gap-2 rounded-full border border-border bg-secondary/60 px-4 py-1.5 text-sm text-muted-foreground">
-            <span className="h-2 w-2 rounded-full bg-primary" /> Open to internships · {profile.location}
-          </p>
-        </Reveal>
-        <Reveal delay={100}>
-          <h1 className="mt-8 font-display text-6xl font-semibold leading-[1.02] tracking-tight md:text-8xl">
-            {profile.name.split(" ")[0]} <span className="text-gradient">{profile.name.split(" ")[1]}</span>
-          </h1>
-        </Reveal>
-        <Reveal delay={200}>
-          <p className="mt-6 text-xl font-medium text-foreground/90 md:text-2xl">{profile.title}</p>
-          <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted-foreground">{profile.intro}</p>
-        </Reveal>
-        <Reveal delay={300}>
-          <div className="mt-10 flex flex-wrap gap-4">
-            <a href="#projects" className="btn-primary">View Projects <ArrowRight className="h-4 w-4" /></a>
-            <a href={profile.resumeUrl} download="Samiksha_Alhat_Resume.pdf" className="btn-ghost"><Download className="h-4 w-4" /> Download Resume</a>
-          </div>
+      <div className="mx-auto grid max-w-6xl items-center gap-14 md:grid-cols-[7fr_4fr]">
+        <div>
+          <Reveal>
+            <p className="inline-flex items-center gap-2 rounded-full border border-border bg-secondary/60 px-4 py-1.5 text-sm text-muted-foreground">
+              <span className="h-2 w-2 rounded-full bg-primary" /> Open to internships · {profile.location}
+            </p>
+          </Reveal>
+          <Reveal delay={100}>
+            <h1 className="mt-8 font-display text-6xl font-semibold leading-[1.02] tracking-tight md:text-8xl">
+              {profile.name.split(" ")[0]} <span className="text-gradient">{profile.name.split(" ")[1]}</span>
+            </h1>
+          </Reveal>
+          <Reveal delay={200}>
+            <p className="mt-6 text-xl font-medium text-foreground/90 md:text-2xl">{profile.title}</p>
+            <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted-foreground">{profile.intro}</p>
+          </Reveal>
+          <Reveal delay={300}>
+            <div className="mt-10 flex flex-wrap gap-4">
+              <a href="#projects" className="btn-primary">View Projects <ArrowRight className="h-4 w-4" /></a>
+              <a href={profile.resumeUrl} download="Samiksha_Alhat_Resume.pdf" className="btn-ghost"><Download className="h-4 w-4" /> Download Resume</a>
+            </div>
+          </Reveal>
+        </div>
+        <Reveal delay={250} className="justify-self-center">
+          <Portrait />
         </Reveal>
       </div>
     </section>
+  );
+}
+
+function Portrait() {
+  const initials = profile.name.split(" ").map((w) => w[0]).join("").slice(0, 2);
+  return (
+    <div className="relative">
+      <div aria-hidden className="absolute -inset-6 rounded-[2.5rem] bg-glow blur-2xl" />
+      <div className="glass relative h-72 w-60 overflow-hidden rounded-[2rem] p-2 md:h-96 md:w-80">
+        {profile.photo ? (
+          <img src={profile.photo} alt={profile.name} className="h-full w-full rounded-[1.6rem] object-cover" />
+        ) : (
+          <div className="flex h-full w-full flex-col items-center justify-center gap-3 rounded-[1.6rem] bg-gradient-primary text-primary-foreground">
+            <span className="font-display text-6xl font-semibold md:text-7xl">{initials}</span>
+            <span className="text-xs uppercase tracking-[0.25em] opacity-80">Photo coming soon</span>
+          </div>
+        )}
+      </div>
+    </div>
   );
 }
 
