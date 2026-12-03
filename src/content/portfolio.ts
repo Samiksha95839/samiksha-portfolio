@@ -1,6 +1,6 @@
 // Edit all portfolio content here.
 import resumeAsset from "../assets/Samiksha_Alhat_Resume.pdf.asset.json";
-import portraitAsset from "../assets/samiksha-portrait.jpeg.asset.json";
+import portraitAsset from "../assets/samiksha-portrait-professional.png.asset.json";
 
 export const profile = {
   name: "Samiksha Alhat",
