@@ -1,6 +1,9 @@
 // Edit all portfolio content here.
 import resumeAsset from "../assets/Samiksha_Alhat_Resume.pdf.asset.json";
-import portraitAsset from "../assets/samiksha-portrait-professional.png.asset.json";
+
+// Served from the project's public folder so the same relative path works in
+// Lovable preview and on the deployed Vercel site.
+export const PORTRAIT_SRC = "/samiksha-portrait-professional.png";
 
 export const profile = {
   name: "Samiksha Alhat",
@@ -8,7 +11,7 @@ export const profile = {
   location: "Pune, India",
   intro:
     "Computer Engineering student who enjoys turning ideas into working software — from full-stack web apps to data-driven tools. Currently seeking AI/ML Engineering and Software Development internships.",
-  photo: portraitAsset.url,
+  photo: PORTRAIT_SRC,
   resumeUrl: resumeAsset.url,
   linkedin: "https://www.linkedin.com/in/samiksha-alhat-56a288352/",
   github: "https://github.com/Samiksha95839",
